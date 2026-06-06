@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339891446704",
+    "project_id": "lab15-firebase-auth",
+    "storage_bucket": "lab15-firebase-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339891446704:android:b556c67b8a0836545c2c75",
+        "android_client_info": {
+          "package_name": "com.example.lab15_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzl4PIVziCLbq9B9OkfbWrBV7PYSmBnQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
